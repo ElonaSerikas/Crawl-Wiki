@@ -1,0 +1,20 @@
+[project]
+name = "crawl-wiki"
+version = "0.1.0"
+description = "Universal encyclopedia crawler"
+requires-python = ">=3.11"
+dependencies = [
+    "curl-cffi>=0.7",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "click>=8.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23", "pytest-cov>=4.0"]
+web = ["flask>=3.0", "flask-cors>=4.0"]
+crypto = ["cryptography>=42.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
